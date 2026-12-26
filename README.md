@@ -53,4 +53,7 @@ sudo chown -R www-data:www-data xExtension-YouTubeDuration
 
 The cache is stored in `youtube-duration-cache.json` under FreshRSS's `DATA_PATH` (normally `<FreshRSS>/data`). The PHP process needs write permission there; cache filesystem failures are logged. The previous hard-coded cache location is not imported, so the cache will rebuild after updating and may temporarily use additional API quota.
 
-To update at a later time, I guess `git pull` inside the folder (or re‑copy the files) and hard‑refresh would do the trick.
+## Update
+```bash
+sudo -u www-data git -C /var/www/freshrss/public/extensions/xExtension-YouTubeDuration pull
+```
